@@ -4,12 +4,6 @@ Where do we want to take the project? Will include
 1. Rewrite of the HTML output logic to use either a lib or OO methodology rather than string concatenation
 2. Support Excel files?
 
-## Version 2.3 - DONE!
-1. Get acquainted with the code base and building Grav plugins
-2. Update the League CSV library to latest, doesn't currently work with PHP 8
-3. Add information about adding unsupported file types to the pages in Grav config
-4. Update the plugin to follow current Grav plugin standards
-
 ## Bug fixes
 * Pulling files from the usr/data directory
 * Unsure if people are still encountering [this issue](https://github.com/Perlkonig/grav-plugin-table-importer/issues/20), I was not able to repro
@@ -39,3 +33,8 @@ Just some thoughts on where we might take this plugin, just brain dumping, not a
 * Loading files from HTTP endpoints
   * This will have security and performance implications
   
+## Version 2.3 - DONE!
+1. Get acquainted with the code base and building Grav plugins
+2. Update the League CSV library to latest, doesn't currently work with PHP 8
+3. Add information about adding unsupported file types to the pages in Grav config
+4. Update the plugin to follow current Grav plugin standards
