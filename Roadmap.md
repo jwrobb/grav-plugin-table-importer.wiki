@@ -18,6 +18,7 @@ Where do we want to take the project? Will include
 
 ## Ideation
 Just some thoughts on where we might take this plugin, just brain dumping, not all are great ideas
+* Use the League CSV XML Converter classes to generate and output the tables
 * Default tables styles
    * Just a few basic options for those that don't want/need special styling
 * Support inline styles?
