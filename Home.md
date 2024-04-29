@@ -10,8 +10,9 @@ If you have tried to attach a file to a page you have probably gotten the "Unsup
 
 Configuration -> Media -> Add Item _(you have to scroll to the bottom of the page)_ Don't forget to to save your changes.
 
-**CSV Files**
-  Add the these values to support attaching CSV files. 
+### CSV Files
+
+Add the these values to support attaching CSV files. 
 |Field |Value
 |:--- |:---
 |File Extension |csv
@@ -20,8 +21,9 @@ Configuration -> Media -> Add Item _(you have to scroll to the bottom of the pag
 |Mime Type |text/csv
 |Image options | <blank>
 
-**YAML Files**
-  Add the these values to support attaching YAML files. (extension yml)
+### YAML Files
+
+Add the these values to support attaching YAML files. (extension yml) This may not be the official way of attaching yml files via the media manager but it works for the purposes of this plugin
 |Field |Value
 |:--- |:---
 |File Extension |yml
