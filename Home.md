@@ -11,7 +11,7 @@ If you have tried to attach a file to a page you have probably gotten the "Unsup
 Configuration -> Media -> Add Item _(you have to scroll to the bottom of the page)_ Don't forget to to save your changes.
 
 **CSV Files**
-Add the these values to support attaching CSV files. 
+  Add the these values to support attaching CSV files. 
 |Field |Value
 |:--- |:---
 |File Extension |csv
@@ -21,7 +21,7 @@ Add the these values to support attaching CSV files.
 |Image options | <blank>
 
 **YAML Files**
-Add the these values to support attaching YAML files. (extension yml)
+  Add the these values to support attaching YAML files. (extension yml)
 |Field |Value
 |:--- |:---
 |File Extension |yml
