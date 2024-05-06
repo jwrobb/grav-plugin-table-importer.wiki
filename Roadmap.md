@@ -36,8 +36,8 @@ Just some thoughts on where we might take this plugin, just brain dumping, not a
 
 ## Historical releases
 
-### Version 2.3 - DONE!
-1. New maintainer, get the new endpoint listed in GPM
-1. Get acquainted with the code base and building Grav plugins
+### Version 2.3
+1. New maintainer, get acquainted with the code base and developing Grav plugins
+1. Get the new endpoint listed in GPM
 1. Update the League CSV library to latest, doesn't currently work with PHP 8
 1. Add information about adding unsupported file types to the pages in Grav config
