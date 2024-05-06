@@ -1,8 +1,8 @@
-Where do we want to take the project? Will include 
+# Roadmap
+Where do we want to take the project? There is probably some sweet Github method for managing this. I will have to get that someday..
 
 ## Version 3.0
-1. Rewrite of the HTML output logic to use either a lib or OO methodology rather than string concatenation
-2. Support Excel files?
+1. TBD
 
 ## Bug fixes
 * Pulling files from the usr/data directory
@@ -10,9 +10,10 @@ Where do we want to take the project? Will include
 * shortcode interpretation of not needing the "file" in the brackets
 
 
-## Ideation
+## Feature Ideation
 Just some thoughts on where we might take this plugin, just brain dumping, not all are great ideas
-* Use the League CSV XML Converter classes to generate and output the tables
+* Rewrite of the HTML output logic to use either a lib or OO methodology rather than string concatenation
+* Support Excel files?
 * Default tables styles
    * Just a few basic options for those that don't want/need special styling
 * Support inline styles?
@@ -33,8 +34,11 @@ Just some thoughts on where we might take this plugin, just brain dumping, not a
 * Loading files from HTTP endpoints
   * This will have security and performance implications
   
+
+# Historical releases
+
 ## Version 2.3 - DONE!
+1. New maintainer, get the new endpoint listed in GPM
 1. Get acquainted with the code base and building Grav plugins
-2. Update the League CSV library to latest, doesn't currently work with PHP 8
-3. Add information about adding unsupported file types to the pages in Grav config
-4. Update the plugin to follow current Grav plugin standards
+1. Update the League CSV library to latest, doesn't currently work with PHP 8
+1. Add information about adding unsupported file types to the pages in Grav config
