@@ -1,4 +1,3 @@
-# Roadmap
 Where do we want to take the project? There is probably some sweet Github method for managing this. I will have to get that someday..
 
 ## Version 3.0
@@ -35,9 +34,9 @@ Just some thoughts on where we might take this plugin, just brain dumping, not a
   * This will have security and performance implications
   
 
-# Historical releases
+## Historical releases
 
-## Version 2.3 - DONE!
+### Version 2.3 - DONE!
 1. New maintainer, get the new endpoint listed in GPM
 1. Get acquainted with the code base and building Grav plugins
 1. Update the League CSV library to latest, doesn't currently work with PHP 8
