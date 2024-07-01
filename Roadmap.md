@@ -1,4 +1,4 @@
-Where do we want to take the project? There is probably some sweet Github method for managing this. I will have to get that someday..
+Where do we want to take the project? Just a place to jot down my ideas and thoughts. The release notes will be the official source of what is contained in each release. This is more of a running list of reminders and planning.
 
 ## Version 3.0
 1. Move to using DOM functions rather than string concatenation to build the HTML
