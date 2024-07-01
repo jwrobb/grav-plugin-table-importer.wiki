@@ -1,7 +1,9 @@
 Where do we want to take the project? There is probably some sweet Github method for managing this. I will have to get that someday..
 
 ## Version 3.0
-1. TBD
+1. Move to using DOM functions rather than string concatenation to build the HTML
+2. Add footer parameter and output footer section in HTML
+3. Use filter_var for boolean params
 
 ## Bug fixes
 * Pulling files from the usr/data directory
