@@ -13,7 +13,7 @@ Where do we want to take the project? There is probably some sweet Github method
 
 ## Feature Ideation
 Just some thoughts on where we might take this plugin, just brain dumping, not all are great ideas
-* Rewrite of the HTML output logic to use either a lib or OO methodology rather than string concatenation
+* ~~Rewrite of the HTML output logic to use either a lib or OO methodology rather than string concatenation~~
 * Support Excel files?
 * Default tables styles
    * Just a few basic options for those that don't want/need special styling
