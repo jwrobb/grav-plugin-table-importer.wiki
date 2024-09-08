@@ -1,9 +1,7 @@
 Where do we want to take the project? Just a place to jot down my ideas and thoughts. The release notes will be the official source of what is contained in each release. This is more of a running list of reminders and planning.
 
-## In Progress - Version 3.0
-1. Move to using DOM functions rather than string concatenation to build the HTML
-2. Add footer parameter and output footer section in HTML
-3. Use filter_var for boolean params
+## In Progress - Version 3.1
+1. ???
 
 ## TODOs and Bug fixes
 * Pulling files from the usr/data directory
@@ -37,6 +35,10 @@ Just some thoughts on where we might take this plugin, just brain dumping, not a
   * _This will have security and performance implications_  
 
 ## Historical releases
+### Version 3.0
+1. Move to using DOM functions rather than string concatenation to build the HTML
+2. Add footer parameter and output footer section in HTML
+3. Use filter_var for boolean params
 
 ### Version 2.3
 1. New maintainer, get acquainted with the code base and developing Grav plugins
