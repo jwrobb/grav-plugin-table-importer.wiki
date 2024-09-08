@@ -9,7 +9,7 @@ Where do we want to take the project? Just a place to jot down my ideas and thou
 * Pulling files from the usr/data directory
 * Unsure if people are still encountering [this issue](https://github.com/Perlkonig/grav-plugin-table-importer/issues/20), I was not able to repro
 * shortcode interpretation of not needing the "file" in the brackets
-* Create a demo site
+* ~~Create a demo site~~
 
 
 ## Feature Ideation
@@ -34,8 +34,7 @@ Just some thoughts on where we might take this plugin, just brain dumping, not a
    * I think the user/data directory does this, but getting the file in there isn't straightforward
 * ~~Upgrade to latest version of the League CSV library, current ver incompatible with PHP 8~~
 * Loading files from HTTP endpoints
-  * This will have security and performance implications
-  
+  * _This will have security and performance implications_  
 
 ## Historical releases
 
