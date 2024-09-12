@@ -23,6 +23,7 @@ Just some thoughts on where we might take this plugin, just brain dumping, not a
    * https://github.com/finanalyst/grav-plugin-datatables
    * There are a bunch of other table plugins we could explore tighter integration with
 * Sticky headers/footer rows
+   * Note: position: sticky && uniqid()
 * Custom attribute/value pairs
    * e.g.
       * attr=data-cell attrval=name <-- Same name/value pair for all cells
