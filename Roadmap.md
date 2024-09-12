@@ -34,6 +34,7 @@ Just some thoughts on where we might take this plugin, just brain dumping, not a
 * ~~Upgrade to latest version of the League CSV library, current ver incompatible with PHP 8~~
 * Loading files from HTTP endpoints
   * _This will have security and performance implications_  
+* Changeable rendering logic table/dev output
 
 ## Historical releases
 ### Version 3.0
