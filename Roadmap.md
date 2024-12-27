@@ -7,7 +7,7 @@ Where do we want to take the project? Just a place to jot down my ideas and thou
 1. [Issue-2](https://github.com/jwrobb/grav-plugin-table-importer/issues/2) - Raw parameter not enabling rendered HTML into cells. 
 
 ## TODOs and Bug fixes
-* Pulling files from the usr/data directory
+* Fix: Pulling files from the usr/data directory
 * Unsure if people are still encountering [this issue](https://github.com/Perlkonig/grav-plugin-table-importer/issues/20), I was not able to repro
 * shortcode interpretation of not needing the "file" in the brackets
 * Fix: Shortened form include `[ti=mytable.yaml/]
