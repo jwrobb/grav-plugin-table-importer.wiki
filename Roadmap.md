@@ -1,6 +1,9 @@
 Where do we want to take the project? Just a place to jot down my ideas and thoughts. The release notes will be the official source of what is contained in each release. This is more of a running list of reminders and planning.
 
-## In Progress - Version 3.1
+## In Progress - Ver 3.1
+1. Sticky table headers
+
+## In Progress - Ver 3.0.1
 1. [Issue-2](https://github.com/jwrobb/grav-plugin-table-importer/issues/2) - Raw parameter not enabling rendered HTML into cells. 
 
 ## TODOs and Bug fixes
