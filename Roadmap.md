@@ -40,7 +40,7 @@ Just some thoughts on where we might take this plugin, just brain dumping, not a
 * Loading files from HTTP endpoints
   * _This will have security and performance implications_  
 * Changeable rendering logic table/div output
-* Check and put int integration with the [TableSorter Plugin](https://github.com/Perlkonig/grav-plugin-tablesorter)
+* Check and put add integration with the [TableSorter Plugin](https://github.com/Perlkonig/grav-plugin-tablesorter)
 
 ## Historical releases
 ### Version 3.0
