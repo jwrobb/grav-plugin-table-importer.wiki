@@ -1,11 +1,11 @@
 Where do we want to take the project? Just a place to jot down my ideas and thoughts. The release notes will be the official source of what is contained in each release. This is more of a running list of reminders and planning.
 
-## In Progress - Ver 3.1
-1. Sticky table headers
-
 ## In Progress - Ver 3.0.1
-1. [Issue-2](https://github.com/jwrobb/grav-plugin-table-importer/issues/2) - Raw parameter not enabling rendered HTML into cells. 
+1. [Issue-2](https://github.com/jwrobb/grav-plugin-table-importer/issues/2) - Raw parameter not disabling escaping in cells. 
 2. Undocumented bug - Caption parameter not working correctly
+
+## In Progress - Ver 3.1
+1. Sticky table headers??
 
 ## TODOs and Bug fixes
 * Fix: Pulling files from the usr/data directory (e.g., `file=data:tables/mytable.yaml`)
@@ -39,7 +39,8 @@ Just some thoughts on where we might take this plugin, just brain dumping, not a
 * ~~Upgrade to latest version of the League CSV library, current ver incompatible with PHP 8~~
 * Loading files from HTTP endpoints
   * _This will have security and performance implications_  
-* Changeable rendering logic table/dev output
+* Changeable rendering logic table/div output
+* Check and put int integration with the [TableSorter Plugin](https://github.com/Perlkonig/grav-plugin-tablesorter)
 
 ## Historical releases
 ### Version 3.0
