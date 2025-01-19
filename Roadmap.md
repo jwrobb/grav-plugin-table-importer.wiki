@@ -19,6 +19,7 @@ Where do we want to take the project? Just a place to jot down my ideas and thou
 Just some thoughts on where we might take this plugin, just brain dumping, not all are great ideas
 * ~~Rewrite of the HTML output logic to use either a lib or OO methodology rather than string concatenation~~
 * Support Excel files?
+* Non-symmetrical data, spanned cells
 * Default tables styles
    * Just a few basic options for those that don't want/need special styling
 * Support inline styles?
