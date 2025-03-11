@@ -1,11 +1,7 @@
 Where do we want to take the project? Just a place to jot down my ideas and thoughts. The release notes will be the official source of what is contained in each release. This is more of a running list of reminders and planning.
 
-## In Progress - Ver 3.0.1
-1. [Issue-2](https://github.com/jwrobb/grav-plugin-table-importer/issues/2) - Raw parameter not disabling escaping in cells. 
-2. Undocumented bug - Caption parameter not working correctly
-
-## In Progress - Ver 3.1
-1. Sticky table headers??
+## Ver 3.1
+1. TBD
 
 ## TODOs and Bug fixes
 * Fix: Pulling files from the usr/data directory (e.g., `file=data:tables/mytable.yaml`)
@@ -44,12 +40,17 @@ Just some thoughts on where we might take this plugin, just brain dumping, not a
 * Check and put add integration with the [TableSorter Plugin](https://github.com/Perlkonig/grav-plugin-tablesorter)
 
 ## Historical releases
-### Version 3.0
+
+### Version 3.0.1 ([release](https://github.com/jwrobb/grav-plugin-table-importer/releases/tag/v3.0.1))
+1. [Issue-2](https://github.com/jwrobb/grav-plugin-table-importer/issues/2) - Raw parameter not disabling escaping in cells. 
+2. Undocumented bug - Caption parameter not working correctly
+
+### Version 3.0 ([release](https://github.com/jwrobb/grav-plugin-table-importer/releases/tag/v3.0.0))
 1. Move to using DOM functions rather than string concatenation to build the HTML
 2. Add footer parameter and output footer section in HTML
 3. Use filter_var for boolean params
 
-### Version 2.3
+### Version 2.3 ([release](https://github.com/jwrobb/grav-plugin-table-importer/releases/tag/v2.3.0))
 1. New maintainer, get acquainted with the code base and developing Grav plugins
 1. Get the new endpoint listed in GPM
 1. Update the League CSV library to latest, doesn't currently work with PHP 8
