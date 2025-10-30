@@ -39,7 +39,7 @@ Just some thoughts on where we might take this plugin, just brain dumping, not a
 ## Historical releases
 
 ### Version 3.1.0 ([release](https://github.com/jwrobb/grav-plugin-table-importer/releases/tag/v3.1.0))
-1. Corrected issue with header defaulted to enabled from previous 2.x release
+1. [Issue-7](https://github.com/jwrobb/grav-plugin-table-importer/issues/7) - Corrected issue with header defaulted to enabled from previous 2.x release
 2. Added plugin admin form elements for setting site-wide default
 3. Added validation for csv parameters
 
