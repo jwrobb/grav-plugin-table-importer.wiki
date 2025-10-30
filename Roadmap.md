@@ -1,15 +1,12 @@
 Where do we want to take the project? Just a place to jot down my ideas and thoughts. The release notes will be the official source of what is contained in each release. This is more of a running list of reminders and planning.
 
-## Ver 3.1
+## Ver 3.x
 1. TBD
 
 ## TODOs and Bug fixes
-* Fix: Pulling files from the usr/data directory (e.g., `file=data:tables/mytable.yaml`)
 * Unsure if people are still encountering [this issue](https://github.com/Perlkonig/grav-plugin-table-importer/issues/20), I was not able to repro
 * shortcode interpretation of not needing the "file" in the brackets
 * Fix: Shortened form include `[ti=mytable.yaml/]
-* ~~Create a demo site~~
-
 
 ## Feature Ideation
 Just some thoughts on where we might take this plugin, just brain dumping, not all are great ideas
@@ -40,6 +37,11 @@ Just some thoughts on where we might take this plugin, just brain dumping, not a
 * Check and put add integration with the [TableSorter Plugin](https://github.com/Perlkonig/grav-plugin-tablesorter)
 
 ## Historical releases
+
+### Version 3.1.0 ([release](https://github.com/jwrobb/grav-plugin-table-importer/releases/tag/v3.1.0))
+1. Corrected issue with header defaulted to enabled from previous 2.x release
+2. Added plugin admin form elements for setting site-wide default
+3. Added validation for csv parameters
 
 ### Version 3.0.1 ([release](https://github.com/jwrobb/grav-plugin-table-importer/releases/tag/v3.0.1))
 1. [Issue-2](https://github.com/jwrobb/grav-plugin-table-importer/issues/2) - Raw parameter not disabling escaping in cells. 
