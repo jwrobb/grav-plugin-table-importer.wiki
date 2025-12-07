@@ -3,11 +3,11 @@ Where do we want to take the project? Just a place to jot down my ideas and thou
 ## Ver 4.x
 1. Handle asymmetric data (i.e. empty table cells)
 2. Refactor the process method so it's less monolithic. Create smaller, focused, and testable protected methods 
+3. BUG FIX: Shortened form `[ti=mytable.yaml/]` works correctly now
 
 ## TODOs and Bug fixes
 * Unsure if people are still encountering [this issue](https://github.com/Perlkonig/grav-plugin-table-importer/issues/20), I was not able to repro
 * shortcode interpretation of not needing the "file" in the brackets
-* Fix: Shortened form include `[ti=mytable.yaml/]
 
 ## Feature Ideation
 Just some thoughts on where we might take this plugin, just brain dumping, not all are great ideas
