@@ -1,7 +1,8 @@
 Where do we want to take the project? Just a place to jot down my ideas and thoughts. The release notes will be the official source of what is contained in each release. This is more of a running list of reminders and planning.
 
-## Ver 3.x
-1. TBD
+## Ver 4.x
+1. Handle asymmetric data (i.e. empty table cells)
+2. Refactor the process method so it's less monolithic. Create smaller, focused, and testable protected methods 
 
 ## TODOs and Bug fixes
 * Unsure if people are still encountering [this issue](https://github.com/Perlkonig/grav-plugin-table-importer/issues/20), I was not able to repro
